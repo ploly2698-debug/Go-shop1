@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amazon Tablets Collection</title>
+  <style>
+    :root{
+      --bg: #fff4f8;
+      --card: #ffffff;
+      --accent: #ff0099;
+      --accent2: #ff4da6;
+      --text-dark: #1a1a1a;
+      --muted: #6b7280;
+      font-family: "Poppins", "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg) 0%, #fff 100%);
+      color:var(--text-dark);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      min-height:100vh;
+    }
+
+    header{
+      width:100%;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.1);
+    }
+
+    header .logo{
+      background:white;
+      color:var(--accent);
+      width:64px;
+      height:64px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:24px;
+      margin:0 auto 10px;
+    }
+
+    header h1{
+      margin:8px 0 5px;
+      font-size:26px;
+      font-weight:700;
+    }
+
+    header p{
+      font-size:14px;
+      opacity:0.9;
+    }
+
+    main{
+      width:100%;
+      max-width:1200px;
+      padding:40px 20px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+      gap:24px;
+      width:100%;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:14px;
+      box-shadow:0 8px 28px rgba(0,0,0,0.08);
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      transition:transform .3s ease, box-shadow .3s ease;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 12px 36px rgba(0,0,0,0.15);
+    }
+
+    .img-wrap{
+      width:100%;
+      aspect-ratio:4/3;
+      background:#000;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .img-wrap img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .4s ease;
+    }
+
+    .card:hover .img-wrap img{
+      transform:scale(1.05);
+    }
+
+    .content{
+      padding:16px;
+      flex:1;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+
+    .title{
+      font-weight:600;
+      font-size:16px;
+      color:#222;
+      margin-bottom:6px;
+      line-height:1.4;
+    }
+
+    .price{
+      color:var(--accent);
+      font-weight:700;
+      font-size:17px;
+      margin-bottom:10px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:white;
+      text-align:center;
+      padding:10px;
+      border-radius:10px;
+      font-weight:700;
+      text-decoration:none;
+      transition:opacity .3s;
+    }
+
+    .btn:hover{opacity:.85;}
+
+    footer{
+      margin-top:auto;
+      width:100%;
+      text-align:center;
+      padding:20px;
+      background:#fafafa;
+      color:var(--muted);
+      font-size:13px;
+      border-top:1px solid #eee;
+    }
+
+    @media (max-width:600px){
+      header h1{font-size:22px;}
+      .btn{font-size:14px;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Am</div>
+    <h1>Amazon Tablets Collection</h1>
+    <p>Discover the best Android and iOS tablets — curated by meme 💖</p>
+  </header>
+
+  <main>
+    <div class="products">
+
+      <div class="card">
+        <div class="img-wrap">
+          <img src="meme.jpg" alt="Wacom DTK2420K0 Cintiq Pro 24 Creative Pen Display – 4K Graphic Drawing Monitor with 8192 Pen Pressure and 99% Adobe RGB , Black">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">Wacom DTK2420K0 Cintiq Pro 24 Creative Pen Display – 4K Graphic Drawing Monitor with 8192 Pen Pressure and 99% Adobe RGB , Black</div>
+            <div class="price">$1949.95</div>
+          </div>
+          <a class="btn" href="https://amzn.to/3VYICOI" target="_blank">Buy from Amazon</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="img-wrap">
+          <img src="amazon.jpg" alt="Xencelabs Pen Display 24, Drawing Tablet with 4K Screen Monitor, 99% Adobe RGB Graphic Drawing Display with 40 Customizable Quick Keys, 2 Battery-Free Pens, 8192 Levels Pressure for Win/Mac/Linux">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">Xencelabs Pen Display 24, Drawing Tablet with 4K Screen Monitor, 99% Adobe RGB Graphic Drawing Display with 40 Customizable Quick Keys, 2 Battery-Free Pens, 8192 Levels Pressure for Win/Mac/Linux</div>
+            <div class="price">$1749.00</div>
+          </div>
+         <a href="https://amzn.to/3KGwvmV" target="_blank" class="btn">
+  Buy from Amazon
+</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="img-wrap">
+          <img src="Yoo.jpg" alt="Samsung Galaxy Tab A9+">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">HUION KAMVAS Pro 19 4K UHD Drawing Tablet with Touch Screen, 96% Adobe RGB Drawing Monitor with 1.07 Billion Colors, PenTech 4.0 Stylus PW600, 16384 Pen Pressure, Slim Pen, Keydial Mini, 18.4inch</div>
+            <div class="price">$1749.00</div>
+          </div>
+          <a class="btn" href="https://a.co/d/a97CUhB" target="_blank">Buy from Amazon</a>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <div class="img-wrap">
+          <img src="Tcl.jpg" alt="Samsung Galaxy Tab A9+">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">HUION KAMVAS Pro 19 4K UHD Drawing Tablet with Touch Screen, 96% Adobe RGB Drawing Monitor with 1.07 Billion Colors, PenTech 4.0 Stylus PW600, 16384 Pen Pressure, Slim Pen, Keydial Mini, 18.4inch</div>
+            <div class="price">$1659.59</div>
+          </div>
+          <a class="btn" href="https://amzn.to/42VfThJ?tag=myshop202520c-20" target="_blank">Buy from Amazon</a>
+           </div>
+      </div>
+          
+      <div class="card">
+        <div class="img-wrap">
+          <img src="Hee.jpg" alt="Samsung Galaxy Tab A9+">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">ASUS TUF A18 Gaming Laptop - AMD Ryzen 7 260 Beat i9-13905H - NVIDIA RTX 5060-64GB RAM -4TB SSD -18" WUXGA Display - RGB Backlit Keyboard -Thunderbolt 4 - FHD Camera -Gamer Creative Videao Editing</div>
+            <div class="price">$2029.00</div>
+          </div>
+          <a class="btn" href="https://amzn.to/4q6bnqg" target="_blank">Buy from Amazon</a>
+           </div>
+      </div>
+          
+      <div class="card">
+        <div class="img-wrap">
+          <img src="Pee.jpg" alt="Samsung Galaxy Tab A9+">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">HUION KAMVAS Pro 19 4K UHD Drawing Tablet with Touch Screen, 96% Adobe RGB Drawing Monitor with 1.07 Billion Colors, PenTech 4.0 Stylus PW600, 16384 Pen Pressure, Slim Pen, Keydial Mini, 18.4inch</div>
+            <div class="price">$2359.00</div>
+          </div>
+          <a class="btn" href="https://amzn.to/3VWN5kX" target="_blank">Buy from Amazon</a>
+           </div>
+      </div>
+          
+      <div class="card">
+        <div class="img-wrap">
+          <img src="See.jpg" alt="Samsung Galaxy Tab A9+">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">HUION KAMVAS Pro 19 4K UHD Drawing Tablet with Touch Screen, 96% Adobe RGB Drawing Monitor with 1.07 Billion Colors, PenTech 4.0 Stylus PW600, 16384 Pen Pressure, Slim Pen, Keydial Mini, 18.4inch</div>
+            <div class="price">$1799.00</div>
+          </div>
+          <a class="btn" href="https://amzn.to/4nRX5s8" target="_blank">Buy from Amazon</a>
+           </div>
+      </div>
+          
+      <div class="card">
+        <div class="img-wrap">
+          <img src="hoho.jpg" alt="Samsung Galaxy Tab A9+">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">MSI Katana 15 HX 15.6” 165Hz QHD+ Gaming Laptop: Intel Core i9-14900HX, NVIDIA Geforce RTX 5070, 32GB DDR5, 1TB NVMe SSD, RGB Keyboard, Win 11 Home: Black B14WGK-016US</div>
+            <div class="price">$1659.59</div>
+          </div>
+          <a class="btn" href="https://amzn.to/4pUK16u" target="_blank">Buy from Amazon</a>
+           </div>
+      </div>
+          
+      <div class="card">
+        <div class="img-wrap">
+          <img src="Tee.jpg" alt="Samsung Galaxy Tab A9+">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">Lenovo ThinkPad P16s Gen3 Mobile Workstation, Intel Ultra 7-155H, 32 GB DDR5 RAM, 2 TB PCIe SSD, 16" WUXGA (1920x1200) Touchscreen, Nvidia G-Force RTX 500, Backlit Keyboard, W11 Pro, Black</div>
+            <div class="price">$1639.00</div>
+          </div>
+          <a class="btn" href="https://amzn.to/47g1AGR" target="_blank">Buy from Amazon</a>
+           </div>
+      </div>
+          
+      <div class="card">
+        <div class="img-wrap">
+          <img src="Bee.jpg" alt="Samsung Galaxy Tab A9+">
+        </div>
+        <div class="content">
+          <div>
+            <div class="title">HUION KAMVAS Pro 19 4K UHD Drawing Tablet with Touch Screen, 96% Adobe RGB Drawing Monitor with 1.07 Billion Colors, PenTech 4.0 Stylus PW600, 16384 Pen Pressure, Slim Pen, Keydial Mini, 18.4inch</div>
+            <div class="price">$1659.59</div>
+          </div>
+          <a class="btn" href="https://amzn.to/46ZKoEl" target="_blank">Buy from Amazon</a>
+          
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Jojo’s Amazon Storefront — All rights reserved 💼
+  </footer>
+</body>
+</html>
